@@ -1,0 +1,44 @@
+{
+  "dataset": "zhihu",
+  "scope": "all",
+  "test_sha256_lf": "c04e55e146071deade89fe7d4be19b5e01c594800f90c711b6748f9d0cb8427b",
+  "python": "3.12.5",
+  "checkpoint_sha256": "fd712d486fe997d23a13dbc4611e61d6cf435c739e9c1b1e641d9f61169afead",
+  "seed": 1,
+  "batch_size": 128,
+  "device": "cpu",
+  "torch": "2.4.0+cpu",
+  "cuda": null,
+  "hardware": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "method": "full_CIMDL",
+  "n": 894,
+  "labels": [
+    "support",
+    "conflict"
+  ],
+  "confusion_true_by_pred": [
+    [
+      141,
+      65
+    ],
+    [
+      49,
+      639
+    ]
+  ],
+  "accuracy": 87.24832214765101,
+  "macro_f1": 81.5112330198537,
+  "per_class_f1": [
+    71.21212121212122,
+    91.8103448275862
+  ],
+  "published_reference": {
+    "accuracy": 87.63,
+    "macro_f1": 82.02,
+    "per_class_f1": [
+      71.98,
+      92.06
+    ]
+  },
+  "matches_report_at_2_decimals": false
+}

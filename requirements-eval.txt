@@ -1,0 +1,6 @@
+torch==2.4.0
+transformers==4.44.2
+numpy==1.26.4
+boto3==1.35.16
+tokenizers==0.19.1
+tqdm==4.66.5

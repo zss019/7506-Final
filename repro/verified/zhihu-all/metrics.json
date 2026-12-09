@@ -1,0 +1,44 @@
+{
+  "dataset": "zhihu",
+  "scope": "all",
+  "test_sha256_lf": "c04e55e146071deade89fe7d4be19b5e01c594800f90c711b6748f9d0cb8427b",
+  "python": "3.12.4",
+  "checkpoint_sha256": "fd712d486fe997d23a13dbc4611e61d6cf435c739e9c1b1e641d9f61169afead",
+  "seed": 1,
+  "batch_size": 128,
+  "device": "cuda",
+  "torch": "2.4.0+cu121",
+  "cuda": "12.1",
+  "hardware": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "method": "full_CIMDL",
+  "n": 894,
+  "labels": [
+    "support",
+    "conflict"
+  ],
+  "confusion_true_by_pred": [
+    [
+      141,
+      65
+    ],
+    [
+      46,
+      642
+    ]
+  ],
+  "accuracy": 87.58389261744966,
+  "macro_f1": 81.89936797176394,
+  "per_class_f1": [
+    71.7557251908397,
+    92.04301075268818
+  ],
+  "published_reference": {
+    "accuracy": 87.63,
+    "macro_f1": 82.02,
+    "per_class_f1": [
+      71.98,
+      92.06
+    ]
+  },
+  "matches_report_at_2_decimals": false
+}

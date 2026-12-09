@@ -1,0 +1,54 @@
+{
+  "dataset": "sciencenet",
+  "scope": "all",
+  "test_sha256_lf": "edf713b34cca7763bae4ffd49a8632cfb6c2150707b81a97878bf932dd0d9e3e",
+  "python": "3.12.4",
+  "checkpoint_sha256": "9324afca163db496de128d1a6baf30fbb0cf2cd414f9c57d7fce582909e27178",
+  "seed": 1,
+  "batch_size": 128,
+  "device": "cuda",
+  "torch": "2.4.0+cu121",
+  "cuda": "12.1",
+  "hardware": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "method": "full_CIMDL",
+  "n": 2000,
+  "labels": [
+    "conflict",
+    "neutral",
+    "support"
+  ],
+  "confusion_true_by_pred": [
+    [
+      29,
+      144,
+      14
+    ],
+    [
+      20,
+      917,
+      105
+    ],
+    [
+      3,
+      192,
+      576
+    ]
+  ],
+  "accuracy": 76.1,
+  "macro_f1": 60.920603239284105,
+  "per_class_f1": [
+    24.267782426778243,
+    79.9128540305011,
+    78.58117326057298
+  ],
+  "published_reference": {
+    "accuracy": 76.2,
+    "macro_f1": 61,
+    "per_class_f1": [
+      24.27,
+      79.97,
+      78.78
+    ]
+  },
+  "matches_report_at_2_decimals": false
+}

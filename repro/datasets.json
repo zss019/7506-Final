@@ -1,0 +1,46 @@
+{
+  "zhihu": {
+    "directory": "zhihu_dataset",
+    "labels": [
+      "support",
+      "conflict"
+    ],
+    "checkpoint": "Text_MLT_Causual_RNN_ATT.ckpt",
+    "sha256": "fd712d486fe997d23a13dbc4611e61d6cf435c739e9c1b1e641d9f61169afead",
+    "test_sha256": "c04e55e146071deade89fe7d4be19b5e01c594800f90c711b6748f9d0cb8427b",
+    "rows": 894,
+    "pad_size": 100,
+    "hidden_size": 128,
+    "reported": {
+      "accuracy": 87.63,
+      "macro_f1": 82.02,
+      "per_class_f1": [
+        71.98,
+        92.06
+      ]
+    }
+  },
+  "sciencenet": {
+    "directory": "ScienceNet_dataset",
+    "labels": [
+      "conflict",
+      "neutral",
+      "support"
+    ],
+    "checkpoint": "Text_MLT_Causual_RNN_ATT-kxw.ckpt",
+    "sha256": "9324afca163db496de128d1a6baf30fbb0cf2cd414f9c57d7fce582909e27178",
+    "test_sha256": "edf713b34cca7763bae4ffd49a8632cfb6c2150707b81a97878bf932dd0d9e3e",
+    "rows": 2000,
+    "pad_size": 64,
+    "hidden_size": 64,
+    "reported": {
+      "accuracy": 76.2,
+      "macro_f1": 61,
+      "per_class_f1": [
+        24.27,
+        79.97,
+        78.78
+      ]
+    }
+  }
+}
